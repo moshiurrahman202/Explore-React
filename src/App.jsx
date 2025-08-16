@@ -2,6 +2,7 @@ import Todo from "./Todo"
 import Actors from "./Actors"
 import Singer from "./Singer";
 import Boollist from "./Boollist";
+import Datalist from "./Datalist";
 
 function App() {
  const heros = ["sakib khan", "shalman sha", "slman khan", "omor sany", "moahiur rahman sumon"];
@@ -16,9 +17,17 @@ function App() {
   {id: 3, name: "mujib badh", price: 765},
   {id: 4, name: "inclabe murdabadh", print: 467}
  ]
+ const listofdata = [
+  {name: "sumon", age: 23, company: "google"},
+  {name: "riyaz", age: 25, company: "instagram"},
+  {name: "rony", age: 26, company: "linkdin"},
+  {name: "ashif", age: 77, company: "marajmidiya"},
+  {name: "jishan", age: 30, company: "bdjods"}
+ ]
   return (
     <>
       <h1>Vite + React</h1>
+      <Datalist datas={listofdata}></Datalist>
       <Boollist books={books}></Boollist>
       {/* {boollist.map(book => <Boollist book={book}></Boollist>)} */}
       {
